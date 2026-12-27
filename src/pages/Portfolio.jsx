@@ -1,8 +1,11 @@
 import "./Portfolio.css"
+import ProjectList from "../components/ProjectList"
 
 function Portfolio() {
     return (
-        <div className="portfolio">In progress...</div>
+        <div className="portfolio">
+            <ProjectList />
+        </div>
     )
 }
 
