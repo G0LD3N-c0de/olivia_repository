@@ -9,6 +9,7 @@ export const projects = [
     imageAlt: 'Resume preview',
     image: './images/hero.png',
     summary: 'Short summary goes here.',
+    longDescription: 'test',
   },
   {
     slug: 'song-of-sparrows',
@@ -18,6 +19,7 @@ export const projects = [
     image: './images/hero.png',
     imageAlt: 'Screenshot of the Song of Sparrows level',
     summary: 'Short summary goes here.',
+    longDescription: 'test',
   },
   {
     slug: 'hes-the-worst',
@@ -27,5 +29,6 @@ export const projects = [
     image: './images/hero.png',
     imageAlt: 'Cover of the He’s the Worst pitch package',
     summary: 'Short summary goes here.',
+    longDescription: 'test',
   },
 ];

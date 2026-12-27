@@ -1,4 +1,5 @@
 import './ProjectCard.css';
+import { Link } from 'react-router-dom';
 
 function formatDate(iso) {
   // Appending a time avoids the off-by-one-day bug from UTC parsing.
@@ -24,9 +25,9 @@ export default function ProjectCard({
   return (
     <article className="project-card">
       {/* Decorative duplicate of the title link, so skip it for keyboard/screen readers */}
-      <a className="project-card__image-link" href={href} tabIndex={-1} aria-hidden="true">
+      <Link className="projct-card__image-link" to={href} tabIndex={-1} aria-hidden="true">
         <img className="project-card__image" src={image} alt={imageAlt} loading="lazy" />
-      </a>
+      </Link>
 
       <div className="project-card__body">
         <p className="project-card__meta">
@@ -34,14 +35,14 @@ export default function ProjectCard({
         </p>
 
         <h2 className="project-card__title">
-          <a href={href}>{title}</a>
+          <Link to={href}>{title}</Link>
         </h2>
 
         <p className="project-card__summary">{summary}</p>
 
-        <a className="project-card__more" href={href}>
+        <Link className="project-card__more" to={href}>
           Read more<span className="visually-hidden"> about {title}</span>
-        </a>
+        </Link>
       </div>
     </article>
   );
